@@ -5,11 +5,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/grishma-kamath/DSA-Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/grishma-kamath/DSA-Questions/tree/master/0229-majority-element-ii) |
 | [0525-contiguous-array](https://github.com/grishma-kamath/DSA-Questions/tree/master/0525-contiguous-array) |
 ## Hash Table
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/grishma-kamath/DSA-Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/grishma-kamath/DSA-Questions/tree/master/0229-majority-element-ii) |
 | [0525-contiguous-array](https://github.com/grishma-kamath/DSA-Questions/tree/master/0525-contiguous-array) |
 ## Prefix Sum
 |  |
@@ -31,12 +33,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/grishma-kamath/DSA-Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/grishma-kamath/DSA-Questions/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/grishma-kamath/DSA-Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/grishma-kamath/DSA-Questions/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/grishma-kamath/DSA-Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/grishma-kamath/DSA-Questions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
