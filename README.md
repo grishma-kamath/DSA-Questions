@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0018-4sum](https://github.com/grishma-kamath/DSA-Questions/tree/master/0018-4sum) |
 | [0169-majority-element](https://github.com/grishma-kamath/DSA-Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/grishma-kamath/DSA-Questions/tree/master/0229-majority-element-ii) |
 | [0525-contiguous-array](https://github.com/grishma-kamath/DSA-Questions/tree/master/0525-contiguous-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0018-4sum](https://github.com/grishma-kamath/DSA-Questions/tree/master/0018-4sum) |
 | [0169-majority-element](https://github.com/grishma-kamath/DSA-Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/grishma-kamath/DSA-Questions/tree/master/0229-majority-element-ii) |
 ## Counting
@@ -44,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/grishma-kamath/DSA-Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/grishma-kamath/DSA-Questions/tree/master/0229-majority-element-ii) |
+## Two Pointers
+|  |
+| ------- |
+| [0018-4sum](https://github.com/grishma-kamath/DSA-Questions/tree/master/0018-4sum) |
 <!---LeetCode Topics End-->
